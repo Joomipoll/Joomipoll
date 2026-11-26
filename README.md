@@ -36,8 +36,8 @@ Yet my pull toward technology started even earlier: as a kid, instead of drawing
 - **Formal Methods**: Haskell, Lean, Mathematica
 - **Networking**: POSIX sockets (C), Wireshark, Burp Suite Pro, nmap, curl, Falcon
 - **Scripting**: Lua, JavaScript, Bash
-- **Data Formats**: ASN.1, JSON
-- **Documentation**: Quarto, LaTeX, HTML, CSS, YAML
+- **Data Formats**: ASN.1, JSON, YAML
+- **Documentation**: Quarto, LaTeX, HTML, CSS
 - **Dev Environment**: Git, Vim, VSCode, Docker, CMake
 - **Sound Tools**: iZotope RX, Renoise
 
