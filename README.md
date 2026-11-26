@@ -11,13 +11,13 @@
 
 **Which languages ​​do i speak**: EN B2 🇺🇸, RU C2 🇷🇺, NO 🇳🇴, LA B1
 
-**What am i interested in**: Philosophy, Trail Running, Supsurging, Math
+**What am i interested in**: Philosophy, Trail Running, Supsurfing, Math
 
 **Psychoprofile**: INTP, 5w4, sanguine
 
-**Music profile**: IDM, DnB, Jazz, Experimantal Electronic, Toxic Dub, Death Metal, Webcore, Hip-House, LoFi-House, Downtempo, Orbcore, Rave-Techno, Black Metal, Industrial Techno
+**Music profile**: IDM, DnB, Jazz, Experimental Electronic, Toxic Dub, Death Metal, Webcore, Hip-House, LoFi-House, Downtempo, Orbcore, Rave-Techno, Black Metal, Industrial Techno
 
-**Political profile**: Moderate liberal, cosmopolitian
+**Political profile**: Moderate liberal, cosmopolitan
 
 I got into programming at age 10 through Visual Basic.
 I was inspired by my older brother, a sysadmin who built custom PCs.
@@ -49,8 +49,8 @@ Yet my pull toward technology started even earlier: as a kid, instead of drawing
 
 ### Selected Projects:
 
-| Project                                                                                  | What is this for                                                                                                     | Technologies                                                       |
-| ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| Falcon                                                                                   | A system management platform, used for the administration, launching, and management of services such as AIPolygon   | C++, REST, Kubernetes, Terraform                                   |
-| Railway Zeppelin                                                                         | Platform for covert data transmission and attacks on IoT                                                             | C, C++, Kubernetes, Terraform, GNS3, Grafana + Prometheus, REST    |
-| TredoVoice                                                                               | A voice engine and development environment for creating voices, sounds, and other audio special effects              | C++, ImGui, Qt, APIs, PostgreSQL                                   |
+| Project | What is this for | Technologies |
+| - | - | - |
+| Falcon | A system management platform, used for the administration, launching, and management of services such as AIPolygon | C++, REST, Kubernetes, Terraform |
+| Railway Zeppelin | Platform for covert data transmission and attacks on IoT | C, C++, Kubernetes, Terraform, GNS3, Grafana + Prometheus, REST |
+| TredoVoice | A voice engine and development environment for creating voices, sounds, and other audio special effects | C++, ImGui, Qt, APIs, PostgreSQL |
